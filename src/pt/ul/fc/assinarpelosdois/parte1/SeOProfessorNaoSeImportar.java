@@ -10,7 +10,7 @@ public class SeOProfessorNaoSeImportar {
     public static void naoEDeEstranharEleSoQuerReceberSoQueNao() {
         // sem argumentos, corre em modo lento, que e apenas para testes. Quem
         // chama deve usar semEspera = true.
-        naoEDeEstranharEleSoQuerReceberSoQueNao(false);
+        naoEDeEstranharEleSoQuerReceberSoQueNao(true);
     }
 
     public static void naoEDeEstranharEleSoQuerReceberSoQueNao(boolean semEspera) {

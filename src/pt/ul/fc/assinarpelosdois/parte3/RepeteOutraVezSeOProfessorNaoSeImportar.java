@@ -7,7 +7,7 @@ public class RepeteOutraVezSeOProfessorNaoSeImportar {
         // TODO: Por defeito semEspera = false (modo lento), que so
         // serve para depuracao. Para correr a serio, chamar com
         // semEspera = true.
-        seOProfessorNaoSeImportar(false);
+        seOProfessorNaoSeImportar(true);
     }
 
     public static void seOProfessorNaoSeImportar(boolean semEspera) {
@@ -23,11 +23,6 @@ public class RepeteOutraVezSeOProfessorNaoSeImportar {
 
     public static void naoEDeEstranharEleSoQuerReceberSoQueNao() {
         System.out.println("não é de estranhar, ele só quer receber (so que nao)");
-        // Pequeno atraso para nao sobrecarregar o servidor.
-        long fim = System.nanoTime() + 4 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
         talvezEuPondereIrAsAulasDepois();
     }
 
@@ -39,7 +34,7 @@ public class RepeteOutraVezSeOProfessorNaoSeImportar {
     public static void masHojeNaoDa() {
         // sem argumentos, corre em modo lento, que só serve para depuração. Antes
         // de publicar, passar semEspera = true!
-        masHojeNaoDa(false);
+        masHojeNaoDa(true);
     }
 
     public static void masHojeNaoDa(boolean semEspera) {

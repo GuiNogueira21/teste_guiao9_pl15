@@ -27,10 +27,6 @@ public class RepeteSeUmDiaAlguemPerguntarPorMim {
         System.out.println("Meu bem, ouve as minhas preces");
         // esta espera ativa serve apenas para imitar um cálculo demorado. Deve ser
         // retirada antes de publicar o código. Senão o programa fica muito lento!
-        long fim = System.nanoTime() + 10 * 1000 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
         seAsAulasComparecesBemMePodesSocorrer();
         euSeiDoiTantoAcordarCedinho();
         RepeteMasPecoComCarinho.masPecoComCarinho();
